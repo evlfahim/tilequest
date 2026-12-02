@@ -1,0 +1,18 @@
+{
+  "name": "incomplete-demo",
+  "label": "Incomplete demo (missing glyphs/bitmask)",
+  "palette": ["#000000", "not-a-color"],
+  "glyphs": {
+    "wall": "#",
+    "floor": "."
+  },
+  "bitmask": {
+    "enabled": true,
+    "bits": ["N", "E", "S", "W"],
+    "glyphs": {
+      "0": "#",
+      "1": "┴",
+      "2": "╞"
+    }
+  }
+}

@@ -59,3 +59,21 @@ describe('scoreFidelity', () => {
     expect(text).toContain('Overall fidelity')
   })
 })
+
+describe('incomplete tileset fixture', () => {
+  it('scores an incomplete tileset below a complete one', async () => {
+    const { readFileSync } = await import('node:fs')
+    const { fileURLToPath } = await import('node:url')
+    const { dirname, join } = await import('node:path')
+    const here = dirname(fileURLToPath(import.meta.url))
+    const raw = JSON.parse(readFileSync(join(here, '..', '..', '..', 'data', 'tilesets', 'incomplete-demo.json'), 'utf8'))
+    const r = scoreFidelity(raw, 'rogue')
+    expect(r.tileset.ok).toBe(false)
+    expect(r.tileset.errors.length).toBeGreaterThan(0)
+    expect(r.tileset.glyphCoverage).toBeLessThan(1)
+    expect(r.tileset.bitmaskCoverage).toBeLessThan(1)
+    expect(r.tileset.paletteScore).toBeLessThan(1)
+    const good = scoreFidelity(goodTileset, 'rogue')
+    expect(r.overall).toBeLessThan(good.overall)
+  })
+})
