@@ -24,7 +24,7 @@ Plain web: TypeScript + Vite + Vitest, no paid services; core logic in packages/
 Keep packages/core free of DOM/canvas: export createGame(seed, profile, tileset), step(state, input), renderModel(state), and validateTileset(tileset). Wrap as an npm package or Vite plugin that injects the core into any host app; UI consumes the same API.
 
 ## Steps
-- [ ] 1. Scaffold Vite+TypeScript app and add Vitest: npm create vite@latest tilequest -- --template vanilla-ts && cd tilequest && npm i && npm i -D vitest && npm test -- --run
+- [x] 1. Scaffold Vite+TypeScript app and add Vitest: npm create vite@latest tilequest -- --template vanilla-ts && cd tilequest && npm i && npm i -D vitest && npm test -- --run
 - [ ] 2. Create packages/core with seeded RNG and map generator: npm pkg set type=module && mkdir -p packages/core/src data/tilesets && npm test -- --run
 - [ ] 3. Implement movement/collision/FOV engine with profiles: add packages/core/src/rules.ts and tests for Rogue/NetHack/DF-like diagonal and wall-slide behavior
 - [ ] 4. Add tileset loader and CP437 glyph/bitmask validator: data/tilesets/*.json plus validateTileset() and unit tests
