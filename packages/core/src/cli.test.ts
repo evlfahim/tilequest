@@ -12,6 +12,10 @@ describe('cli', () => {
     expect(stdout).toContain('Overall fidelity:')
   }, 90000)
 
+  it('fails cleanly on unknown tileset', async () => {
+    await expect(run('npx', ['tsx', 'packages/core/src/cli.ts', '--tileset', 'bogus'], { timeout: 60000 })).rejects.toThrow()
+  }, 90000)
+
   it('fails cleanly on unknown profile', async () => {
     await expect(run('npx', ['tsx', 'packages/core/src/cli.ts', '--profile', 'bogus'], { timeout: 60000 })).rejects.toThrow()
   }, 90000)

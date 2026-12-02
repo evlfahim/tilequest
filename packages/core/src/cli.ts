@@ -38,8 +38,14 @@ async function main() {
 
   getProfile(profileName) // validate
   const tilesetPath = join(repoRoot, 'data', 'tilesets', `${tilesetName}.json`)
-  const raw = JSON.parse(await readFile(tilesetPath, 'utf8'))
-  const tileset = loadTileset(raw)
+  let raw: string
+  try {
+    raw = await readFile(tilesetPath, 'utf8')
+  } catch {
+    throw new Error(`Unknown tileset: ${tilesetName} (expected data/tilesets/${tilesetName}.json)`)
+  }
+  const rawJson = JSON.parse(raw)
+  const tileset = loadTileset(rawJson)
 
   const inputs: GameInput[] = moves.map(m => {
     const mv = MOVES[m]
