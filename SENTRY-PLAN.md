@@ -32,7 +32,7 @@ Keep packages/core free of DOM/canvas: export createGame(seed, profile, tileset)
 - [x] 6. Build browser UI: tileset picker, map canvas, bitmask toggle, profile selector, and score panel
 - [x] 7. Wire UI to core via renderModel/step only, keeping DOM out of packages/core
 - [x] 8. Add deterministic replay: seed + profile + tileset hash reproduces the same map and final state
-- [ ] 9. Add CLI runner: npx tsx packages/core/src/cli.ts --seed 1 --profile nethack --tileset df-default
+- [x] 9. Add CLI runner: npx tsx packages/core/src/cli.ts --seed 1 --profile nethack --tileset df-default
 - [ ] 10. Add CI-style check script: npm run check = typecheck + tests + CLI smoke run
 - [ ] 11. Add README with run instructions, core API, plugin wrapping guide, and screenshots/placeholder
 - [ ] 12. Final verification: npm run check && npm run build && npm run preview
