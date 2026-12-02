@@ -30,7 +30,7 @@ Keep packages/core free of DOM/canvas: export createGame(seed, profile, tileset)
 - [x] 4. Add tileset loader and CP437 glyph/bitmask validator: data/tilesets/*.json plus validateTileset() and unit tests
 - [x] 5. Add fidelity scoring: glyph coverage, bitmask correctness, palette match, and port-rule consistency report
 - [x] 6. Build browser UI: tileset picker, map canvas, bitmask toggle, profile selector, and score panel
-- [ ] 7. Wire UI to core via renderModel/step only, keeping DOM out of packages/core
+- [x] 7. Wire UI to core via renderModel/step only, keeping DOM out of packages/core
 - [ ] 8. Add deterministic replay: seed + profile + tileset hash reproduces the same map and final state
 - [ ] 9. Add CLI runner: npx tsx packages/core/src/cli.ts --seed 1 --profile nethack --tileset df-default
 - [ ] 10. Add CI-style check script: npm run check = typecheck + tests + CLI smoke run
