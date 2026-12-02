@@ -36,3 +36,7 @@ Keep packages/core free of DOM/canvas: export createGame(seed, profile, tileset)
 - [x] 10. Add CI-style check script: npm run check = typecheck + tests + CLI smoke run
 - [x] 11. Add README with run instructions, core API, plugin wrapping guide, and screenshots/placeholder
 - [x] 12. Final verification: npm run check && npm run build && npm run preview
+- [ ] 13. Make CLI unknown-tileset errors print a friendly 'Unknown tileset' message instead of raw ENOENT
+- [ ] 14. Replace tests/smoke.test.ts with a real end-to-end smoke test (createGame/step/renderModel/replay)
+- [ ] 15. Add a failing fidelity case (e.g. incomplete tileset JSON) so scoreFidelity differentiates
+- [ ] 16. Fix README project layout (src/ not src/web) and add real screenshots or remove the placeholder section
