@@ -59,6 +59,6 @@ describe('bitmaskGlyph', () => {
   })
   it('returns glyph for mask when enabled', () => {
     const ts = loadTileset(dfDefault)
-    expect(bitmaskGlyph(ts, 7)).toBe('#')
+    expect(bitmaskGlyph(ts, 7)).toBe('┼')
   })
 })
