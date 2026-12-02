@@ -1,0 +1,1 @@
+- 2026-12-03 03:24 Step 1 done: Scaffolded Vite+TypeScript app (vanilla-ts) into the repo root, installed deps, added Vitest with a smoke test, set test/typecheck scripts, renamed title to TileQuest. Verified: npm test passes (1 test), npm run build succeeds.
