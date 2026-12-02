@@ -1,0 +1,15 @@
+{
+  "name": "rogue-classic",
+  "label": "Rogue-like classic",
+  "palette": ["#000000", "#aaaaaa", "#ffffff"],
+  "glyphs": {
+    "wall": "#",
+    "floor": ".",
+    "player": "@"
+  },
+  "bitmask": {
+    "enabled": false,
+    "bits": ["N", "E", "S", "W"],
+    "glyphs": {}
+  }
+}
