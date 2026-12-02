@@ -69,13 +69,13 @@ JSON files in `data/tilesets/` (`df-default`, `rogue-classic`, `nethack-like`). 
 
 ## Screenshots
 
-Placeholder — add screenshots here (e.g. `docs/screenshot-map.png`, `docs/screenshot-score.png`) after running `npm run dev`.
+![TileQuest browser UI](docs/screenshot-map.png)
 
 ## Project layout
 
 ```
 packages/core/src   pure TS engine (rng, map, rules, tileset, fidelity, game, replay, cli)
 data/tilesets       CP437 tileset JSON data
-src/web (src/)      browser UI (main.ts, style.css)
+src/                browser UI (main.ts, style.css)
 tests/              smoke tests
 ```
